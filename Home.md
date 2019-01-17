@@ -5,9 +5,7 @@ to applications written in the Prolog language.
 To use this module in your application, you need to follow these steps:
 1. Put the predicates that you want to expose through XML-RPC into a module.
 1. You need to export at least one predicate which takes 2 arguments - first is for your output while the second one is input.
-1. Register your module by calling predicate `register` with your module's name as an argument like in the example below.
-
-`register(NameOfYourModule)`
+1. Register your module by calling predicate `register` with your module's name as an argument like in this example: `register(NameOfYourModule)`.
 ## Description of module API
 This section should show you everything you need to know about what this module expects from your application and what you can expect from this module.
 ### Input
