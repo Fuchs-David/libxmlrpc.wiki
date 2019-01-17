@@ -20,3 +20,5 @@ It is recommended to only use the following codes directly from within your appl
 * -32602 ---> server error. invalid method parameters
 * -32500 ---> application error
 * -32099 .. -32000 ---> any error message
+
+Support of more standard faults from http://xmlrpc-epi.sourceforge.net/specs/rfc.fault_codes.php may appear in the future.
