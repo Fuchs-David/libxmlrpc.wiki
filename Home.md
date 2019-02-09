@@ -8,9 +8,11 @@ To use this module in your application, you need to follow these steps:
 1. Register your module by calling predicate `register` with your module's name as an argument like in this example: `register('NameOfYourModule')`.
 
 You have several options to start the server:
-  * Use the `server/0` predicate to start server listening on the default port of 8080.
-  * Use the `server/1` predicate to specify the port you want.
-  * Use the `server/2` predicate to specify the port and SSL information (certificate file location, key file location, password) in the following way: `ssl(["certificate-file","key-file","password"])`. This is the recommended option for servers accessible from the internet.
+* Use the `server/0` predicate to start server listening on the default port of 8080.
+* Use the `server/1` predicate to specify the port you want.
+* Use the `server/1` predicate to specify the SSL information (certificate file location, key file location, password) in the following way: `ssl(["certificate-file","key-file","password"])`.
+* Use the `server/2` predicate to specify the port and the SSL information from the previous point.
+It is highly recommended to use the HTTPS version for servers accessible from the internet.
 ## Description of module API
 This section should show you everything you need to know about what this module expects from your application and what you can expect from this module.
 ### Input
