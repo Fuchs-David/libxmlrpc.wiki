@@ -12,6 +12,7 @@ You have several options to start the server:
 * Use the `server/1` predicate to specify the port you want.
 * Use the `server/1` predicate to specify the SSL information (certificate file location, key file location, password) in the following way: `ssl(["certificate-file","key-file","password"])`.
 * Use the `server/2` predicate to specify the port and the SSL information from the previous point.
+
 It is highly recommended to use the HTTPS version for servers accessible from the internet.
 ## Description of module API
 This section should show you everything you need to know about what this module expects from your application and what you can expect from this module.
